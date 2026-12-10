@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Track Progressive Overload: A Simple Log Method</title>
+<meta name="description" content="What to write down each session, two progression rules that work, how to read your trend and what to do when a lift stalls. Plus a free iPhone log.">
+<link rel="canonical" href="https://plusultrafitapp.github.io/progressive-overload-tracker/">
+<link rel="icon" type="image/png" href="../icon-512.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#0a84ff">
+<!-- Smart App Banner: uncomment at launch, once https://apps.apple.com/app/id6809051074 is live.
+<meta name="apple-itunes-app" content="app-id=6809051074">
+-->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="+UltraFit">
+<meta property="og:title" content="How to track progressive overload">
+<meta property="og:description" content="What to write down each session, two progression rules that work, how to read your trend and what to do when a lift stalls. Plus a free iPhone log.">
+<meta property="og:url" content="https://plusultrafitapp.github.io/progressive-overload-tracker/">
+<meta property="og:image" content="https://plusultrafitapp.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@plusUltraFitApp">
+<meta name="twitter:title" content="How to track progressive overload">
+<meta name="twitter:description" content="What to write down each session, two progression rules that work, how to read your trend and what to do when a lift stalls. Plus a free iPhone log.">
+<meta name="twitter:image" content="https://plusultrafitapp.github.io/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "+UltraFit",
+  "alternateName": [
+    "Plus UltraFit",
+    "+UltraFit: Gym Workout Tracker"
+  ],
+  "description": "A workout tracker and gym log for iPhone and Apple Watch, with a built-in strength coach, Siri set logging and calorie and macro tracking. Logging is free, with no account and no ads; an optional +UltraFit Pro subscription or lifetime purchase adds Ask the coach, an adaptive week plan, 12 programs, smart nutrition and deeper stats. The log is stored on the user's iPhone.",
+  "applicationCategory": "HealthApplication",
+  "applicationSubCategory": "Workout tracker",
+  "operatingSystem": "iOS 26 or later, watchOS 10 or later",
+  "url": "https://plusultrafitapp.github.io/",
+  "image": "https://plusultrafitapp.github.io/icon-512.png",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "+UltraFit",
+    "email": "plusultrafitapp@gmail.com"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much weight should I add each time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The smallest jump your gym allows: often 2.5 kg or 5 lb for barbell lifts, and the next dumbbell up for dumbbell work. Smaller jumps keep your reps from collapsing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does adding reps count as progressive overload?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. More reps at the same weight, more sets, or the same work at a lower effort are all progress. Double progression uses reps first and weight second."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often should I try to progress?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Newer lifters can often add weight every session on the main lifts. Later, progress shows over weeks, so judge it on a four to eight week trend."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I do when I can’t add weight anymore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Repeat the weight, check sleep and food, add a set or two across the week, or switch rep ranges. After a long hard block, a lighter week often helps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does +UltraFit tell me when to add weight?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The coach suggests your next weight and plans your next session for free. Plateau and deload calls and the 12 programs are part of +UltraFit Pro."
+      }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+  .calc label { display: block; font-size: 15px; margin: 0 0 10px; }
+  .calc output { display: block; font-size: 20px; font-weight: 700; margin: 14px 0 4px; }
+  .calc { background: linear-gradient(135deg, color-mix(in srgb, var(--accent-2) 12%, var(--card)), var(--card)); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "+UltraFit",
+      "item": "https://plusultrafitapp.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://plusultrafitapp.github.io/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to track progressive overload",
+      "item": "https://plusultrafitapp.github.io/progressive-overload-tracker/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="article">
+<nav class="nav"><div class="container">
+  <a class="brand" href="../"><img src="../apple-touch-icon.png" alt="" width="30" height="30">+UltraFit</a>
+  <div class="nav-links"><a class="hide-sm" href="../#features">Features</a><a class="hide-sm" href="../#pricing">Pricing</a><a href="../#guides">Guides</a><a href="../support/">Support</a></div>
+</div></nav>
+
+  <div class="wrap">
+    <p class="crumb"><a href="../">+UltraFit</a> &rsaquo; <a href="../#guides">Guides</a></p>
+    <header class="app">
+      <img class="icon" src="../icon-512.png" width="80" height="80" alt="+UltraFit app icon">
+      <div>
+        <h1>How to track progressive overload</h1>
+        <p class="tagline">What to log, which rule to follow, and how to tell if it&rsquo;s working.</p>
+      </div>
+    </header>
+
+    <main>
+      <p class="lede">Progressive overload means asking a little more of a muscle over time: more weight,
+      more reps, more sets, or the same work done with cleaner form and less effort. You can&rsquo;t manage
+      what you don&rsquo;t record, so tracking it comes down to logging the same few numbers every session
+      and following one simple rule for when to add.</p>
+      <!-- App Store CTA. Pre-launch the App Store URL 404s; the visible text is the data-prelaunch text.
+           At launch: change the link text to "Download on the App Store". -->
+      <p class="appstore-cta" data-prelaunch="Coming soon to the App Store"><span class="cta"><span class="apple">&#63743;</span> Coming soon to the App Store</span><!-- AT LAUNCH: replace span with <a class="cta" href="https://apps.apple.com/app/id6809051074">Download on the App Store</a> --></p>
+
+      <h2>What to write down every session</h2>
+      <div class="card">
+        <ul class="facts">
+          <li><strong>The exercise, named the same way every time.</strong> &ldquo;Incline DB press&rdquo; one week and
+          &ldquo;incline dumbbell bench&rdquo; the next splits one lift into two histories.</li>
+          <li><strong>Weight and reps for every work set</strong>, not just the heaviest one.</li>
+          <li><strong>Which sets were warm-ups</strong>, so they don&rsquo;t inflate your totals.</li>
+          <li><strong>Effort</strong>: RPE (1&ndash;10) or reps in reserve. A 100&nbsp;kg &times; 8 at RPE 7 and the same
+          set at RPE 10 are very different sessions.</li>
+          <li><strong>A short note</strong> when something changes: new grip, a different bench, a bad night&rsquo;s sleep.</li>
+        </ul>
+      </div>
+
+      <h2>Pick one progression rule</h2>
+      <div class="card">
+        <h3>Linear progression (newer lifters)</h3>
+        <p>Add the smallest jump your gym allows, often 2.5&nbsp;kg or 5&nbsp;lb, each session you hit every
+        planned rep. When you miss reps two sessions in a row, the easy gains are over and it&rsquo;s time for a
+        slower rule.</p>
+      </div>
+      <div class="card">
+        <h3>Double progression (almost everyone else)</h3>
+        <p>Choose a rep range, say 8&ndash;12. Keep the weight until every set reaches 12, then add the smallest
+        jump and start again near 8. You progress on reps most weeks and on weight every few weeks.</p>
+      </div>
+      <div class="card">
+        <table>
+          <tr><th>Week</th><th>Bench press, 3 sets</th><th>What happened</th></tr>
+          <tr><td>1</td><td>60&nbsp;kg &times; 10, 9, 8</td><td>Inside the range</td></tr>
+          <tr><td>2</td><td>60&nbsp;kg &times; 11, 10, 9</td><td>+3 reps</td></tr>
+          <tr><td>3</td><td>60&nbsp;kg &times; 12, 12, 12</td><td>Range complete</td></tr>
+          <tr><td>4</td><td>62.5&nbsp;kg &times; 9, 8, 8</td><td>Weight up, reps reset</td></tr>
+        </table>
+      </div>
+
+      <h2>How to read your progress</h2>
+      <div class="card">
+        <p><strong>Compare like with like.</strong> A set of 5 and a set of 10 can&rsquo;t be compared by weight alone.
+        An estimated one-rep max turns any set of ten reps or fewer into one number you can chart; see
+        <a href="../one-rep-max-calculator/">how to estimate your 1 rep max</a>.</p>
+        <p><strong>Look at four to eight weeks, not one session.</strong> Sleep, food and stress move single
+        sessions around. The trend line is what matters.</p>
+        <p><strong>Check your weekly sets.</strong> If a lift stalls while its muscle gets few hard sets a week,
+        volume may be the missing piece. Here&rsquo;s <a href="../weekly-sets-per-muscle/">how many sets per muscle
+        per week</a> most lifters aim for.</p>
+      </div>
+
+      <h2>When a lift stalls</h2>
+      <div class="card">
+        <ul class="facts">
+          <li>Repeat the weight for another session or two before deciding anything.</li>
+          <li>Check the basics outside the gym: sleep, total food and protein.</li>
+          <li>Add a set or two for that muscle across the week, if you&rsquo;re recovering well.</li>
+          <li>Switch to a nearby rep range or a close variation for a few weeks.</li>
+          <li>After a long hard block, take a lighter week, then build back up.</li>
+        </ul>
+      </div>
+
+      <h2>Tracking progressive overload with +UltraFit</h2>
+      <div class="card">
+        <p>+UltraFit is a gym log for iPhone and Apple Watch built around this loop. Log weight, reps and effort
+        for every set, mark warm-up, failure and drop sets, and pick from 260+ exercises so names stay consistent.
+        During a workout you can tap the mic or tell Siri &ldquo;100 for 6&rdquo; and the set is logged.</p>
+        <p>The coach plans your next session and suggests your next weight, free. With Apple Health connected,
+        it holds an increase when your recovery data looks low. Your estimated one-rep max and PRs are
+        tracked for every lift, and Stats show each muscle&rsquo;s weekly sets against a usual range.</p>
+        <p>+UltraFit Pro adds 12 programs with progressive overload built in, a week plan that adjusts when you
+        miss a day, and plateau and deload calls.</p>
+      </div>
+
+      <h2>What&rsquo;s free and what&rsquo;s Pro</h2>
+      <div class="card">
+        <p>Free to log, with no ads and no account: workouts, unlimited routines, history and PRs,
+        Apple Watch, Apple Health, the food log and basic Stats, including estimated one-rep max and
+        weekly sets per muscle. The coach&rsquo;s next-session plan with weights is free too.</p>
+        <p>+UltraFit Pro is optional: $1.99/mo or $19.99/yr (1-month free trial), or $69.99 lifetime
+        (US prices). It adds Ask the coach, a week plan that adjusts when you miss a day, 12 programs,
+        plateau and deload calls, smart nutrition and advanced Stats. Cancelling never locks your own data.</p>
+      </div>
+
+      <h2>Frequently asked questions</h2>
+      <div class="card">
+        <h3>How much weight should I add each time?</h3>
+        <p>The smallest jump your gym allows: often 2.5&nbsp;kg or 5&nbsp;lb for barbell lifts, and the next dumbbell up for dumbbell work. Smaller jumps keep your reps from collapsing.</p>
+      </div>
+      <div class="card">
+        <h3>Does adding reps count as progressive overload?</h3>
+        <p>Yes. More reps at the same weight, more sets, or the same work at a lower effort are all progress. Double progression uses reps first and weight second.</p>
+      </div>
+      <div class="card">
+        <h3>How often should I try to progress?</h3>
+        <p>Newer lifters can often add weight every session on the main lifts. Later, progress shows over weeks, so judge it on a four to eight week trend.</p>
+      </div>
+      <div class="card">
+        <h3>What should I do when I can&rsquo;t add weight anymore?</h3>
+        <p>Repeat the weight, check sleep and food, add a set or two across the week, or switch rep ranges. After a long hard block, a lighter week often helps.</p>
+      </div>
+      <div class="card">
+        <h3>Does +UltraFit tell me when to add weight?</h3>
+        <p>Yes. The coach suggests your next weight and plans your next session for free. Plateau and deload calls and the 12 programs are part of +UltraFit Pro.</p>
+      </div>
+
+      <h2>Related guides</h2>
+      <div class="card">
+        <ul class="facts">
+          <li><a href="../">+UltraFit home: gym log for iPhone and Apple Watch</a></li>
+          <li><a href="../one-rep-max-calculator/">1 rep max calculator: Epley and Brzycki explained</a></li>
+          <li><a href="../weekly-sets-per-muscle/">How many sets per muscle per week</a></li>
+        </ul>
+      </div>
+
+      <h2>Not medical advice</h2>
+      <div class="card">
+        <p>This page and +UltraFit are for general fitness and wellness. +UltraFit isn&rsquo;t a medical
+        device and doesn&rsquo;t diagnose, treat or prevent any condition. Talk to a doctor about a health
+        condition, a pregnancy or an injury, and before you start training hard. Stop if something hurts.</p>
+      </div>
+    </main>
+
+    <footer>
+      +UltraFit &middot; <a href="../">Home</a> &middot; <a href="../support/">Support</a> &middot; <a href="../privacy/">Privacy Policy</a>
+      &middot; <a href="../consumer-health-data/">Consumer Health Data Privacy Policy</a>
+      &middot; <a href="../terms/">Terms of Use</a>
+      &middot; <a href="mailto:plusultrafitapp@gmail.com">plusultrafitapp@gmail.com</a>
+      &middot; Requires iOS 26 or later &middot; &copy; 2026 +UltraFit
+    </footer>
+  </div>
+</body>
+</html>

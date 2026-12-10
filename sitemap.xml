@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://plusultrafitapp.github.io/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://plusultrafitapp.github.io/support/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://plusultrafitapp.github.io/privacy/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://plusultrafitapp.github.io/consumer-health-data/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://plusultrafitapp.github.io/terms/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://plusultrafitapp.github.io/data/</loc><lastmod>2026-12-05</lastmod></url>
+ <url> entries inside the <urlset> of site/sitemap.xml when the pages are copied into the site repo. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://plusultrafitapp.github.io/progressive-overload-tracker/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://plusultrafitapp.github.io/apple-watch-weightlifting-log/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://plusultrafitapp.github.io/log-sets-with-siri/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://plusultrafitapp.github.io/one-rep-max-calculator/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://plusultrafitapp.github.io/weekly-sets-per-muscle/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://plusultrafitapp.github.io/private-workout-tracker/</loc><lastmod>2026-12-09</lastmod></url>
+</urlset>

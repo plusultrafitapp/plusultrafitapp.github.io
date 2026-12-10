@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>+UltraFit food data and credits</title>
+<meta name="description" content="Where +UltraFit's food data comes from: OpenNutrition (restaurant foods, ODbL), Open Food Facts (ODbL) and USDA FoodData Central (CC0). Download the restaurant database +UltraFit bundles.">
+<link rel="canonical" href="https://plusultrafitapp.github.io/data/">
+<link rel="icon" type="image/png" href="../icon-512.png">
+<meta property="og:title" content="+UltraFit food data and credits">
+<meta property="og:url" content="https://plusultrafitapp.github.io/data/">
+<meta property="og:image" content="https://plusultrafitapp.github.io/icon-512.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="article">
+<nav class="nav"><div class="container">
+  <a class="brand" href="../"><img src="../apple-touch-icon.png" alt="" width="30" height="30">+UltraFit</a>
+  <div class="nav-links"><a class="hide-sm" href="../#features">Features</a><a class="hide-sm" href="../#pricing">Pricing</a><a href="../#guides">Guides</a><a href="../support/">Support</a></div>
+</div></nav>
+
+  <div class="wrap">
+    <div class="app">
+      <img class="icon" src="../icon-512.png" width="72" height="72" alt="+UltraFit app icon">
+      <div>
+        <h1>+UltraFit</h1>
+        <p class="tagline">Food data and credits</p>
+      </div>
+    </div>
+    <p class="updated">Last updated 27 November 2026</p>
+
+    <h2>Restaurant foods: OpenNutrition</h2>
+    <div class="card">
+      <p class="lede">+UltraFit's restaurant foods contain information from
+      <a href="https://www.opennutrition.app">OpenNutrition</a>, which is made available here under the
+      <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL)</a>. Its contents are
+      under OpenNutrition's modified <a href="LICENSE-DbCL.txt">Database Contents License</a>.</p>
+      <p>About 3,400 menu items from 42 US chains, kept on your iPhone: no restaurant search leaves it. The
+      numbers are the chains' published nutrition as OpenNutrition compiled it, with AI help, in March 2025
+      (release 2025.1). Menus change, so check a chain's own figures when it matters.</p>
+      <p>The database +UltraFit bundles is a derivative of OpenNutrition's and is offered under the same licence:</p>
+      <ul>
+        <li><a href="RestaurantFoods.sqlite">RestaurantFoods.sqlite</a> (SQLite, about 1 MB): the restaurant
+        items only, per 100 g, with the label's nutrients (calories, protein, carbs, fat, fibre, sugars, sodium,
+        saturated and trans fat, cholesterol). Under the <a href="LICENSE-ODbL.txt">ODbL 1.0</a>.</li>
+        <li><a href="restaurant-foods.py">restaurant-foods.py</a>: the script that builds it from OpenNutrition's
+        <a href="https://www.opennutrition.app/download">download</a>, so every change made to the data can be
+        seen and repeated.</li>
+      </ul>
+      <p>Corrections to the data are welcome at
+      <a href="mailto:opensource@opennutrition.app">opensource@opennutrition.app</a>.</p>
+    </div>
+
+    <h2>Packaged foods and barcodes: Open Food Facts</h2>
+    <div class="card">
+      <p>Product data from <a href="https://world.openfoodfacts.org">Open Food Facts</a>, &copy; Open Food Facts
+      contributors, available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database
+      License</a>.</p>
+    </div>
+
+    <h2>Generic foods: USDA FoodData Central</h2>
+    <div class="card">
+      <p>Generic foods from <a href="https://fdc.nal.usda.gov">USDA FoodData Central</a>, in the public domain
+      (CC0 1.0), kept on your iPhone.</p>
+    </div>
+
+    <footer>
+      +UltraFit · <a href="../">Home</a> · <a href="../support/">Support</a> · <a href="../privacy/">Privacy Policy</a> ·
+      <a href="../consumer-health-data/">Consumer Health Data Privacy Policy</a> ·
+      <a href="../terms/">Terms of Use</a> · © 2026 +UltraFit
+    </footer>
+  </div>
+</body>
+</html>

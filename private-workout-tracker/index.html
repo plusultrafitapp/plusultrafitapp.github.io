@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Private Workout Tracker With No Account or Sign-Up</title>
+<meta name="description" content="What to check before you trust a fitness app with your training data, and how +UltraFit keeps your gym log on your iPhone with no account and no ads.">
+<link rel="canonical" href="https://plusultrafitapp.github.io/private-workout-tracker/">
+<link rel="icon" type="image/png" href="../icon-512.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#0a84ff">
+<!-- Smart App Banner: uncomment at launch, once https://apps.apple.com/app/id6809051074 is live.
+<meta name="apple-itunes-app" content="app-id=6809051074">
+-->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="+UltraFit">
+<meta property="og:title" content="Private workout tracker with no account">
+<meta property="og:description" content="What to check before you trust a fitness app with your training data, and how +UltraFit keeps your gym log on your iPhone with no account and no ads.">
+<meta property="og:url" content="https://plusultrafitapp.github.io/private-workout-tracker/">
+<meta property="og:image" content="https://plusultrafitapp.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@plusUltraFitApp">
+<meta name="twitter:title" content="Private workout tracker with no account">
+<meta name="twitter:description" content="What to check before you trust a fitness app with your training data, and how +UltraFit keeps your gym log on your iPhone with no account and no ads.">
+<meta name="twitter:image" content="https://plusultrafitapp.github.io/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "+UltraFit",
+  "alternateName": [
+    "Plus UltraFit",
+    "+UltraFit: Gym Workout Tracker"
+  ],
+  "description": "A workout tracker and gym log for iPhone and Apple Watch, with a built-in strength coach, Siri set logging and calorie and macro tracking. Logging is free, with no account and no ads; an optional +UltraFit Pro subscription or lifetime purchase adds Ask the coach, an adaptive week plan, 12 programs, smart nutrition and deeper stats. The log is stored on the user's iPhone.",
+  "applicationCategory": "HealthApplication",
+  "applicationSubCategory": "Workout tracker",
+  "operatingSystem": "iOS 26 or later, watchOS 10 or later",
+  "url": "https://plusultrafitapp.github.io/",
+  "image": "https://plusultrafitapp.github.io/icon-512.png",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "+UltraFit",
+    "email": "plusultrafitapp@gmail.com"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need to create an account to use +UltraFit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. There is no sign-up. The optional friends leaderboard uses your iCloud account, and only if you choose to join it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is my workout data stored?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On your iPhone, with an optional backup to your own private iCloud."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does anything leave my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only what you choose: an iCloud backup if you turn it on, food searches to Open Food Facts with no account or device ID, a recipe page you import, leaderboard totals after you join, PRs if you share them, and anything you share yourself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I export or delete all my data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Export Data writes a full CSV, free. Delete All Data erases everything +UltraFit stores on the iPhone and lists what it removes first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to my data if I stop paying for Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nothing is deleted or locked. Your log stays on your iPhone, in your backup and in Export Data, and every free feature keeps working."
+      }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+  .calc label { display: block; font-size: 15px; margin: 0 0 10px; }
+  .calc output { display: block; font-size: 20px; font-weight: 700; margin: 14px 0 4px; }
+  .calc { background: linear-gradient(135deg, color-mix(in srgb, var(--accent-2) 12%, var(--card)), var(--card)); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "+UltraFit",
+      "item": "https://plusultrafitapp.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://plusultrafitapp.github.io/#guides"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Private workout tracker",
+      "item": "https://plusultrafitapp.github.io/private-workout-tracker/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="article">
+<nav class="nav"><div class="container">
+  <a class="brand" href="../"><img src="../apple-touch-icon.png" alt="" width="30" height="30">+UltraFit</a>
+  <div class="nav-links"><a class="hide-sm" href="../#features">Features</a><a class="hide-sm" href="../#pricing">Pricing</a><a href="../#guides">Guides</a><a href="../support/">Support</a></div>
+</div></nav>
+
+  <div class="wrap">
+    <p class="crumb"><a href="../">+UltraFit</a> &rsaquo; <a href="../#guides">Guides</a></p>
+    <header class="app">
+      <img class="icon" src="../icon-512.png" width="80" height="80" alt="+UltraFit app icon">
+      <div>
+        <h1>A private workout tracker with no account</h1>
+        <p class="tagline">What to check in any fitness app, and how +UltraFit answers each point.</p>
+      </div>
+    </header>
+
+    <main>
+      <p class="lede">A workout log says more about you than it seems: when you train, your bodyweight, your heart
+      rate, sometimes your sleep and what you eat. Many apps ask you to create an account before you log a single
+      set. You can keep a detailed gym log without handing that over. Here&rsquo;s a checklist for any app, and
+      how +UltraFit answers it.</p>
+      <!-- App Store CTA. Pre-launch the App Store URL 404s; the visible text is the data-prelaunch text.
+           At launch: change the link text to "Download on the App Store". -->
+      <p class="appstore-cta" data-prelaunch="Coming soon to the App Store"><span class="cta"><span class="apple">&#63743;</span> Coming soon to the App Store</span><!-- AT LAUNCH: replace span with <a class="cta" href="https://apps.apple.com/app/id6809051074">Download on the App Store</a> --></p>
+
+      <h2>Seven questions to ask any fitness app</h2>
+      <div class="card">
+        <ul class="facts">
+          <li><strong>Does it need an account?</strong> An account usually means your log lives on someone&rsquo;s server.</li>
+          <li><strong>Where is the log stored?</strong> On your device, in your own cloud, or on the company&rsquo;s servers?</li>
+          <li><strong>What leaves the device, and when?</strong> A good privacy policy lists it plainly.</li>
+          <li><strong>Are there ads or ad trackers?</strong> Ads in a health-adjacent app are a reason to look closer.</li>
+          <li><strong>What does the App Privacy label say?</strong> Every App Store listing has one. Read &ldquo;Data Linked to You&rdquo; first.</li>
+          <li><strong>Can you export and delete everything?</strong> Look for a full export in an open format and a one-step delete.</li>
+          <li><strong>What happens if you stop paying?</strong> Your history shouldn&rsquo;t become hostage to a subscription.</li>
+        </ul>
+      </div>
+
+      <h2>How +UltraFit answers them</h2>
+      <div class="card">
+        <h3>No account, no sign-up, no ads</h3>
+        <p>+UltraFit has no account, sign-in or server of its own. You can skip setup and start logging.</p>
+      </div>
+      <div class="card">
+        <h3>Your log lives on your iPhone</h3>
+        <p>Workouts, food, measurements and photos are stored on your iPhone. Backup is optional and goes to your
+        own private iCloud.</p>
+      </div>
+      <div class="card">
+        <h3>Exactly what leaves it</h3>
+        <ul class="facts">
+          <li>A backup to your own iCloud, if you turn it on.</li>
+          <li>Food searches and barcodes, sent to Open Food Facts with no account or device ID (like any website,
+          it can see your IP address). Restaurant search runs on your iPhone; nothing is sent.</li>
+          <li>A recipe page, requested from its site only when you import a recipe from its link.</li>
+          <li>Your weekly totals and a display name (&ldquo;Anonymous&rdquo; unless you choose otherwise) on the friends
+          leaderboard, only after you join it.</li>
+          <li>Your PRs, only if you turn on sharing them with friends.</li>
+          <li>Anything you share yourself.</li>
+        </ul>
+        <p>Voice set logging and Apple Intelligence features run on your iPhone. Read the details in the
+        <a href="../privacy/">privacy policy</a> and the <a href="../consumer-health-data/">Consumer Health Data
+        Privacy Policy</a>.</p>
+      </div>
+      <div class="card">
+        <h3>Apple Health, only with your permission</h3>
+        <p>Apple Health sync works both ways and only for what you allow. You can change access at any time in
+        the Health app or in Settings.</p>
+      </div>
+      <div class="card">
+        <h3>Export and delete, any time</h3>
+        <p>Export Data writes a full CSV of your log, free, with or without Pro. Delete All Data erases everything
+        +UltraFit stores on the iPhone in one go, and tells you exactly what it removes first. Progress photos can
+        be locked with Face ID.</p>
+      </div>
+      <div class="card">
+        <h3>Pro ending never locks your data</h3>
+        <p>If you try +UltraFit Pro and it ends, nothing you logged is deleted or locked away, and every free
+        feature keeps working.</p>
+      </div>
+
+      <h2>Private doesn&rsquo;t mean bare</h2>
+      <div class="card">
+        <p>Keeping data on the device doesn&rsquo;t cost you features. +UltraFit logs strength workouts from 260+
+        exercises, runs on <a href="../apple-watch-weightlifting-log/">Apple Watch</a>, lets you
+        <a href="../log-sets-with-siri/">log sets with Siri or the mic</a>, tracks PRs and estimated one-rep max,
+        and its coach plans your next session with weights. All of that is free to use. Moving from another app? It can import
+        CSV exports from some other workout apps and your Apple Health workouts.</p>
+      </div>
+
+      <h2>What&rsquo;s free and what&rsquo;s Pro</h2>
+      <div class="card">
+        <p>Free to log, with no ads and no account: workouts, unlimited routines, history and PRs,
+        Apple Watch, Apple Health, the food log and basic Stats, including estimated one-rep max and
+        weekly sets per muscle. The coach&rsquo;s next-session plan with weights is free too.</p>
+        <p>+UltraFit Pro is optional: $1.99/mo or $19.99/yr (1-month free trial), or $69.99 lifetime
+        (US prices). It adds Ask the coach, a week plan that adjusts when you miss a day, 12 programs,
+        plateau and deload calls, smart nutrition and advanced Stats. Cancelling never locks your own data.</p>
+      </div>
+
+      <h2>Frequently asked questions</h2>
+      <div class="card">
+        <h3>Do I need to create an account to use +UltraFit?</h3>
+        <p>No. There is no sign-up. The optional friends leaderboard uses your iCloud account, and only if you choose to join it.</p>
+      </div>
+      <div class="card">
+        <h3>Where is my workout data stored?</h3>
+        <p>On your iPhone, with an optional backup to your own private iCloud.</p>
+      </div>
+      <div class="card">
+        <h3>Does anything leave my phone?</h3>
+        <p>Only what you choose: an iCloud backup if you turn it on, food searches to Open Food Facts with no account or device ID, a recipe page you import, leaderboard totals after you join, PRs if you share them, and anything you share yourself.</p>
+      </div>
+      <div class="card">
+        <h3>Can I export or delete all my data?</h3>
+        <p>Yes. Export Data writes a full CSV, free. Delete All Data erases everything +UltraFit stores on the iPhone and lists what it removes first.</p>
+      </div>
+      <div class="card">
+        <h3>What happens to my data if I stop paying for Pro?</h3>
+        <p>Nothing is deleted or locked. Your log stays on your iPhone, in your backup and in Export Data, and every free feature keeps working.</p>
+      </div>
+
+      <h2>Related guides</h2>
+      <div class="card">
+        <ul class="facts">
+          <li><a href="../">+UltraFit home: gym log for iPhone and Apple Watch</a></li>
+          <li><a href="../apple-watch-weightlifting-log/">Apple Watch workout log for weightlifting</a></li>
+          <li><a href="../log-sets-with-siri/">Log workout sets with Siri or your voice</a></li>
+        </ul>
+      </div>
+
+      <h2>Not medical advice</h2>
+      <div class="card">
+        <p>This page and +UltraFit are for general fitness and wellness. +UltraFit isn&rsquo;t a medical
+        device and doesn&rsquo;t diagnose, treat or prevent any condition. Talk to a doctor about a health
+        condition, a pregnancy or an injury, and before you start training hard. Stop if something hurts.</p>
+      </div>
+    </main>
+
+    <footer>
+      +UltraFit &middot; <a href="../">Home</a> &middot; <a href="../support/">Support</a> &middot; <a href="../privacy/">Privacy Policy</a>
+      &middot; <a href="../consumer-health-data/">Consumer Health Data Privacy Policy</a>
+      &middot; <a href="../terms/">Terms of Use</a>
+      &middot; <a href="mailto:plusultrafitapp@gmail.com">plusultrafitapp@gmail.com</a>
+      &middot; Requires iOS 26 or later &middot; &copy; 2026 +UltraFit
+    </footer>
+  </div>
+</body>
+</html>
