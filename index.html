@@ -7,11 +7,13 @@
 <meta name="description" content="+UltraFit is a gym workout tracker and lifting log for iPhone and Apple Watch. Log sets by voice with the mic or Siri. Free to log, no account, no ads.">
 <link rel="canonical" href="https://plusultrafitapp.github.io/">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="icon" type="image/png" href="icon-512.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<!-- Smart App Banner: switches on when build_home.py runs with LIVE=True -->
+<!-- Smart App Banner: filled in by launch/site-build/appstore_switch.py when LIVE = True -->
+<!--appstore-banner--><!--/appstore-banner-->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="+UltraFit">
 <meta property="og:locale" content="en_US">
@@ -27,6 +29,7 @@
 <meta name="twitter:title" content="+UltraFit: gym workout tracker for iPhone and Apple Watch">
 <meta name="twitter:description" content="A lifting log, strength coach and calorie counter for iPhone and Apple Watch. Free to log, with no account and no ads.">
 <meta name="twitter:image" content="https://plusultrafitapp.github.io/og-image.png">
+<meta name="twitter:image:alt" content="+UltraFit gym workout tracker for iPhone and Apple Watch">
 <link rel="preload" as="image" href="img/02-logging-light-phone.webp" media="(prefers-color-scheme: light)">
 <link rel="preload" as="image" href="img/02-logging-dark-phone.webp" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="assets/site.css">
@@ -40,43 +43,78 @@
       "name": "+UltraFit",
       "alternateName": [
         "Plus UltraFit",
-        "+UltraFit: Gym Workout Tracker"
+        "+UltraFit: Gym Workout Tracker",
+        "+Ultra: Gym Workout Tracker"
       ],
-      "description": "A gym workout tracker and lifting log for iPhone and Apple Watch, with a built-in strength coach, Siri set logging and a calorie and macro tracker. Logging is free, with no account and no ads; an optional +UltraFit Pro subscription or lifetime purchase adds Ask the coach, an adaptive week plan, 12 goal-based programs, smart nutrition and deeper stats. The log is stored on the user's iPhone.",
+      "description": "A private gym workout tracker and lifting log for iPhone and Apple Watch, with no account. Log sets by voice with the in-app mic or Siri, run a rest timer on the Lock Screen and Apple Watch, see weekly sets per muscle, track PRs and estimated one-rep max, and log food with barcode scanning. Logging is free, with no ads; the log is stored on the user's iPhone. An optional +UltraFit Pro subscription or lifetime purchase adds Ask the coach, an adaptive week plan, 12 goal-based programs, smart nutrition and deeper stats.",
       "applicationCategory": "HealthApplication",
       "applicationSubCategory": "Workout tracker",
-      "operatingSystem": "iOS 26 or later, watchOS 10 or later",
+      "operatingSystem": "iOS 26 or later; watchOS 10 or later",
       "url": "https://plusultrafitapp.github.io/",
       "image": "https://plusultrafitapp.github.io/og-image.png",
       "screenshot": [
         "https://plusultrafitapp.github.io/img/02-logging-light.webp",
         "https://plusultrafitapp.github.io/img/01-record-light.webp",
-        "https://plusultrafitapp.github.io/img/04-coach-free-light.webp",
+        "https://plusultrafitapp.github.io/img/03-stats-light.webp",
         "https://plusultrafitapp.github.io/img/09-food-light.webp",
         "https://plusultrafitapp.github.io/img/06-watch-light.webp"
       ],
       "inLanguage": "en",
       "isAccessibleForFree": true,
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free",
+          "description": "Workout logging, history, PRs, Apple Watch, Apple Health, food log with barcode, basic Stats. No ads.",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "+UltraFit Pro Monthly",
+          "price": "1.99",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "1.99",
+            "priceCurrency": "USD",
+            "billingDuration": "P1M",
+            "unitCode": "MON"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "+UltraFit Pro Yearly",
+          "price": "19.99",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "19.99",
+            "priceCurrency": "USD",
+            "billingDuration": "P1Y",
+            "unitCode": "ANN"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "+UltraFit Pro Lifetime",
+          "price": "69.99",
+          "priceCurrency": "USD"
+        }
+      ],
       "featureList": [
-        "Strength workout logging with 260+ exercises, warm-up, failure and drop sets",
-        "Log a set by voice during a workout: tap the mic or tell Siri",
-        "Rest timer on iPhone and Apple Watch",
-        "Plate calculator",
-        "Apple Watch app with heart rate between sets",
-        "On-device strength coach: next session and next weight (free); Ask the coach, adaptive week plan, plateau and deload calls, and sleep, HRV and resting heart rate comparisons (+UltraFit Pro)",
-        "12 goal-based programs, including Barbell 5x5, Push/Pull/Legs and Upper/Lower (+UltraFit Pro); unlimited own routines (free)",
-        "Personal records and estimated one-rep max (1RM)",
-        "Weekly sets per muscle against a usual range",
-        "Calorie counter and macro tracker with food search and barcode (free); meal photo, meal description and nutrition label logging (+UltraFit Pro)",
-        "Two-way Apple Health sync",
-        "CSV import from other workout apps and full CSV export",
-        "Friends leaderboard",
-        "Siri, widgets, Control Center and Live Activities"
+        "Strength workout logging with 260+ exercises, warm-up, failure and drop sets (free)",
+        "Log a set by voice during a workout: tap the in-app mic or tell Siri \"100 for 6\" (free)",
+        "Rest timer on iPhone, the Lock Screen (Live Activity) and Apple Watch (free)",
+        "Apple Watch app: start a plan or routine and log sets with the iPhone away (free)",
+        "Plate calculator that knows your gym's bar and plates (free)",
+        "Personal records and estimated one-rep max (1RM) for every lift (free)",
+        "Weekly sets per muscle against a usual range (free)",
+        "Calorie counter and macro tracker with food search and barcode scanning (free)",
+        "Coach plans the next session and suggests the next weight (free)",
+        "Ask the coach, adaptive week plan, 12 goal-based programs, plateau and deload calls (+UltraFit Pro)",
+        "AI food logging by photo, description or nutrition label (+UltraFit Pro)",
+        "Two-way Apple Health sync; full CSV export; no account; no ads"
       ],
       "author": {
         "@id": "https://plusultrafitapp.github.io/#maker"
@@ -89,9 +127,21 @@
       "@type": "Organization",
       "@id": "https://plusultrafitapp.github.io/#maker",
       "name": "+UltraFit",
+      "alternateName": "Plus UltraFit",
+      "description": "The independent, solo developer of the +UltraFit gym workout tracker for iPhone and Apple Watch, based in California, United States.",
       "url": "https://plusultrafitapp.github.io/",
-      "logo": "https://plusultrafitapp.github.io/icon-512.png",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://plusultrafitapp.github.io/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
       "email": "plusultrafitapp@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+      },
       "sameAs": [
         "https://x.com/plusUltraFitApp",
         "https://www.instagram.com/plusultrafitapp/"
@@ -119,7 +169,7 @@
       "about": {
         "@id": "https://plusultrafitapp.github.io/#app"
       },
-      "dateModified": "2026-12-09",
+      "dateModified": "2026-12-16",
       "primaryImageOfPage": "https://plusultrafitapp.github.io/og-image.png"
     },
     {
@@ -131,7 +181,7 @@
           "name": "Is +UltraFit really free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Logging is. Workouts, routines, history and PRs, the food log with barcode and search, Apple Watch, Apple Health, basic Stats, the leaderboard, export and backup are free, with no ads. +UltraFit Pro is optional and adds the coach’s depth, smart nutrition and deeper stats. +UltraFit Pro is $1.99/month or $19.99/year with a 1-month free trial, or $69.99 once (US prices). If it ends, nothing you logged is locked."
+            "text": "Logging is. Workouts, routines, history and PRs, the food log with barcode and search, Apple Watch, Apple Health, basic Stats, the leaderboard, export and backup are free, with no ads. +UltraFit Pro is optional and adds the coach’s depth, smart nutrition and deeper stats. +UltraFit Pro is $1.99/month or $19.99/year, or $69.99 once (US prices). If it ends, nothing you logged is locked."
           }
         },
         {
@@ -168,6 +218,14 @@
         },
         {
           "@type": "Question",
+          "name": "Can I log a workout on Apple Watch without my iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Start today’s plan, a routine or an empty session on the Watch and log your sets with the iPhone in a locker or at home. The sets are sent to your iPhone log when the two reconnect. See how it works."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Does it count calories and macros too?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -179,7 +237,7 @@
           "name": "Can I move my workout history from another app?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Export a CSV from Strong or Hevy and import it during setup or in You > Data & Backup. +UltraFit shows a preview first."
+            "text": "Yes. Export a CSV from your old workout app and import it during setup or in You > Data & Backup. +UltraFit shows a preview first."
           }
         },
         {
@@ -188,6 +246,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. Both are optional. Connecting Apple Health lets the coach use your sleep and heart data to judge recovery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who makes +UltraFit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "One independent developer in California, United States, who built it to track their own fitness, strength and goals with real data and a proper lifting log. There is no account, no ads, no analytics and no tracking. Contact: plusultrafitapp@gmail.com."
           }
         }
       ]
@@ -210,7 +276,7 @@
     <h1>+UltraFit: gym workout tracker for iPhone and Apple Watch</h1>
     <p class="lede">A lifting log, strength coach and calorie counter in one app. During a workout, tap the mic and say &ldquo;100 for 6&rdquo;, or ask Siri to log a set, and the set is logged. Free to log, with no account and no ads.</p>
     <div class="actions">
-      <span class="cta"><span class="apple" aria-hidden="true">&#63743;</span> Coming soon to the App Store</span>
+      <!--appstore--><span class="cta soon">Coming soon to the App Store</span><!--/appstore-->
       <a class="btn-ghost" href="#features">See how it works</a>
     </div>
     <p class="note">Requires iOS 26 or later. Apple Watch optional.</p>
@@ -242,7 +308,7 @@
     <div class="shot"><picture><source srcset="img/02-logging-dark-phone.webp" media="(prefers-color-scheme: dark)"><img src="img/02-logging-light-phone.webp" width="600" height="1023" alt="A bench press workout being logged in +UltraFit, with last time's sets shown" loading="lazy" decoding="async"></picture></div>
     <div><p class="kicker">Lifting log</p><h2>Log strength workouts fast</h2>
       <p>Pick from 260+ exercises or add your own. Log reps, weight and effort, with warm-up, failure and drop sets, and last time&rsquo;s numbers next to every set. During a workout, tap the mic and say &ldquo;100 for 6&rdquo;, or ask Siri to log a set, and the set is logged.</p>
-      <p>A rest timer runs on your phone, Lock Screen and Apple Watch, and a plate calculator knows your gym&rsquo;s plates.</p>
+      <p>A rest timer runs on your phone, Lock Screen and Apple Watch, and a <a href="barbell-plate-calculator/">plate calculator</a> knows your gym&rsquo;s plates.</p>
       <div class="free-pro"><span class="tag free">Free</span></div></div>
   </article>
 
@@ -274,7 +340,7 @@
   <article class="feature">
     <div class="shot"><picture><source srcset="img/06-watch-dark-phone.webp" media="(prefers-color-scheme: dark)"><img src="img/06-watch-light-phone.webp" width="600" height="1023" alt="+UltraFit on Apple Watch: logging a bench press set and showing heart rate" loading="lazy" decoding="async"></picture></div>
     <div><p class="kicker">Apple Watch workout app</p><h2>Apple Watch, Siri and widgets</h2>
-      <p>Start a session on your wrist, log sets and see your heart rate between them. Start a workout or log a set with Siri. Widgets, Control Center and Live Activities keep today&rsquo;s plan and your rest timer a glance away.</p>
+      <p>Start a session on your wrist, log sets and see your heart rate between them, even with your iPhone in a locker: sets sync when the two reconnect (<a href="apple-watch-workout-without-iphone/">how it works</a>). Start a workout or log a set with Siri. Widgets, Control Center and Live Activities keep today&rsquo;s plan and your rest timer a glance away.</p>
       <div class="free-pro"><span class="tag free">Free</span></div></div>
   </article>
 </div></section>
@@ -303,7 +369,7 @@
       <li>Apple Watch and Apple Health</li>
       <li>Basic Stats, leaderboard, export and backup</li>
     </ul></div>
-    <div class="plan pro"><h3>+UltraFit Pro</h3><p class="price">$1.99/month or $19.99/year with a 1-month free trial, or $69.99 once</p><ul>
+    <div class="plan pro"><h3>+UltraFit Pro</h3><p class="price">$1.99/month or $19.99/year, or $69.99 once</p><ul>
       <li>Ask the coach</li>
       <li>A week plan that adjusts when you miss a day</li>
       <li>12 goal-based programs, plateau and deload calls</li>
@@ -319,14 +385,14 @@
   <h2 class="sub">+UltraFit at a glance</h2>
   <div class="card">
     <ul class="facts">
-      <li><strong>Price:</strong> free to log, no ads. Optional +UltraFit Pro adds the coach&rsquo;s depth, smart nutrition, AI food logging, advanced Stats and health insights. +UltraFit Pro is $1.99/month or $19.99/year with a 1-month free trial, or $69.99 once (US prices). Pro ending never locks your log.</li>
+      <li><strong>Price:</strong> free to log, no ads. Optional +UltraFit Pro adds the coach&rsquo;s depth, smart nutrition, AI food logging, advanced Stats and health insights. +UltraFit Pro is $1.99/month or $19.99/year, or $69.99 once (US prices). Pro ending never locks your log.</li>
       <li><strong>Account:</strong> none needed.</li>
       <li><strong>Devices:</strong> iPhone (iOS 26 or later) and Apple Watch (watchOS 10 or later). Not available for iPad or Android.</li>
       <li><strong>Where your data lives:</strong> on your iPhone, with an optional backup to your own iCloud.</li>
       <li><strong>Exercises:</strong> 260+ built in, plus your own.</li>
       <li><strong>Programs:</strong> 12 with +UltraFit Pro, including Barbell 5&times;5, Push/Pull/Legs and Upper/Lower. Your own routines are free and unlimited.</li>
       <li><strong>Apple Health:</strong> two-way sync for workouts, food, water and weigh-ins; reads sleep, HRV and resting heart rate.</li>
-      <li><strong>Switching apps:</strong> imports a CSV export from Strong or Hevy, or your Apple Health workouts.</li>
+      <li><strong>Switching apps:</strong> imports CSV exports from other workout apps, or your Apple Health workouts.</li>
       <li><strong>Language:</strong> English.</li>
     </ul>
   </div>
@@ -336,9 +402,20 @@
     <p>Your log lives on your iPhone. Restaurant search runs on your iPhone; nothing is sent. Only this leaves it: a backup to your own iCloud, food searches to Open Food Facts with no account or device ID, a recipe page requested from its site when you import from its link, your weekly totals on the friends leaderboard once you join, your PRs if you share them, and anything you share. Read exactly what goes where in the <a href="privacy/">privacy policy</a> and the <a href="consumer-health-data/">Consumer Health Data Privacy Policy</a>.</p>
   </div>
 
+  <h2 class="sub" id="about">Who makes +UltraFit</h2>
+  <div class="card">
+    <ul class="facts">
+      <li><strong>Maker:</strong> +UltraFit is built and run by one independent developer in California, United States.</li>
+      <li><strong>Why it exists:</strong> it was built to track the developer&rsquo;s own fitness, strength and goals, and to keep improving with real data, analytics and a proper lifting log.</li>
+      <li><strong>How it&rsquo;s paid for:</strong> the optional +UltraFit Pro, sold through the App Store. No ads, and no selling or sharing of personal information.</li>
+      <li><strong>Privacy approach:</strong> no account and no server of its own. No third-party analytics, crash-reporting or attribution SDKs. Your log stays on your iPhone.</li>
+      <li><strong>Contact:</strong> <a href="mailto:plusultrafitapp@gmail.com">plusultrafitapp@gmail.com</a>, <a href="https://x.com/plusUltraFitApp">X</a> and <a href="https://www.instagram.com/plusultrafitapp/">Instagram</a>.</li>
+    </ul>
+  </div>
+
   <h2 class="sub" id="faq">Common questions</h2>
   <details class="faq" open><summary>Is +UltraFit really free?</summary>
-    <p>Logging is. Workouts, routines, history and PRs, the food log with barcode and search, Apple Watch, Apple Health, basic Stats, the leaderboard, export and backup are free, with no ads. +UltraFit Pro is optional and adds the coach&rsquo;s depth, smart nutrition and deeper stats. +UltraFit Pro is $1.99/month or $19.99/year with a 1-month free trial, or $69.99 once (US prices). If it ends, nothing you logged is locked.</p></details>
+    <p>Logging is. Workouts, routines, history and PRs, the food log with barcode and search, Apple Watch, Apple Health, basic Stats, the leaderboard, export and backup are free, with no ads. +UltraFit Pro is optional and adds the coach&rsquo;s depth, smart nutrition and deeper stats. +UltraFit Pro is $1.99/month or $19.99/year, or $69.99 once (US prices). If it ends, nothing you logged is locked.</p></details>
   <details class="faq"><summary>Does +UltraFit need an account?</summary>
     <p>No. There is no sign-up. The friends leaderboard uses your iCloud account only if you choose to join it.</p></details>
   <details class="faq"><summary>Does +UltraFit track progressive overload?</summary>
@@ -347,12 +424,16 @@
     <p>Yes. Start a session on your wrist, log sets and see your heart rate between them. Sets you log on the Watch go to your iPhone log. Apple Watch is optional.</p></details>
   <details class="faq"><summary>Can I log sets by voice?</summary>
     <p>Yes, free. During a workout, tap the mic and say &ldquo;100 for 6&rdquo;, or ask Siri to log a set, and the set is logged. See <a href="log-sets-with-siri/">how to log sets with Siri</a>.</p></details>
+  <details class="faq"><summary>Can I log a workout on Apple Watch without my iPhone?</summary>
+    <p>Yes. Start today&rsquo;s plan, a routine or an empty session on the Watch and log your sets with the iPhone in a locker or at home. The sets are sent to your iPhone log when the two reconnect. See <a href="apple-watch-workout-without-iphone/">how it works</a>.</p></details>
   <details class="faq"><summary>Does it count calories and macros too?</summary>
     <p>Yes. The calorie counter and macro tracker are free, with food search, barcode scanning, saved meals and your own foods. +UltraFit Pro adds logging by photo, by describing a meal or from a nutrition label.</p></details>
   <details class="faq"><summary>Can I move my workout history from another app?</summary>
-    <p>Yes. Export a CSV from Strong or Hevy and import it during setup or in You &gt; Data &amp; Backup. +UltraFit shows a preview first.</p></details>
+    <p>Yes. Export a CSV from your old workout app and import it during setup or in You &gt; Data &amp; Backup. +UltraFit shows a preview first.</p></details>
   <details class="faq"><summary>Does it work without Apple Health or Apple Watch?</summary>
     <p>Yes. Both are optional. Connecting Apple Health lets the coach use your sleep and heart data to judge recovery.</p></details>
+  <details class="faq"><summary>Who makes +UltraFit?</summary>
+    <p>One independent developer in California, United States, who built it to track their own fitness, strength and goals with real data and a proper lifting log. There is no account, no ads, no analytics and no tracking. Contact: <a href="mailto:plusultrafitapp@gmail.com">plusultrafitapp@gmail.com</a>.</p></details>
   <p><a href="support/">More answers on the support page</a></p>
 </div></section>
 
@@ -361,17 +442,19 @@
   <div class="guides">
     <a href="progressive-overload-tracker/">How to track progressive overload<span>Keep the weight going up, week after week</span></a>
     <a href="one-rep-max-calculator/">One-rep max (1RM) calculator<span>Epley and Brzycki, and when to trust the number</span></a>
-    <a href="weekly-sets-per-muscle/">Weekly sets per muscle<span>How much training volume to aim for</span></a>
+    <a href="weekly-sets-per-muscle/">How many sets per muscle per week<span>How much training volume to aim for</span></a>
+    <a href="barbell-plate-calculator/">Barbell plate calculator<span>What to load on each side, in kg or lb</span></a>
     <a href="apple-watch-weightlifting-log/">Apple Watch weightlifting log<span>Log sets and reps from your wrist</span></a>
+    <a href="apple-watch-workout-without-iphone/">Apple Watch workout without your iPhone<span>Leave the phone in the locker</span></a>
     <a href="log-sets-with-siri/">Log workout sets with Siri<span>Say the set, keep lifting</span></a>
-    <a href="private-workout-tracker/">Private workout tracker<span>No account, your log stays on your iPhone</span></a>
+    <a href="private-workout-tracker/">Private workout tracker with no account<span>No account, your log stays on your iPhone</span></a>
   </div>
 </div></section>
 
 <section class="closing"><div class="container"><div class="box">
   <h2>Go beyond.</h2>
   <p>Your gym log for iPhone and Apple Watch. Free to log.</p>
-  <span class="cta"><span class="apple" aria-hidden="true">&#63743;</span> Coming soon to the App Store</span>
+  <!--appstore--><span class="cta soon">Coming soon to the App Store</span><!--/appstore-->
 </div></div></section>
 
 <section class="tight"><div class="container narrow">
@@ -384,9 +467,9 @@
   <span>+UltraFit</span>
   <a href="support/">Support</a><a href="privacy/">Privacy Policy</a>
   <a href="consumer-health-data/">Consumer Health Data Privacy Policy</a><a href="terms/">Terms of Use</a>
-  <a href="data/">Food data and credits</a><a href="mailto:plusultrafitapp@gmail.com">plusultrafitapp@gmail.com</a>
+  <a href="#guides">Guides</a><a href="data/">Food data and credits</a><a href="mailto:plusultrafitapp@gmail.com">plusultrafitapp@gmail.com</a>
   <a href="https://x.com/plusUltraFitApp">X</a><a href="https://www.instagram.com/plusultrafitapp/">Instagram</a>
-  <span>Requires iOS 26 or later</span><span>&copy; 2026 +UltraFit</span>
+  <span>Requires iOS 26 or later</span><span>Made by an independent developer in California</span><span>&copy; 2026 +UltraFit</span>
 </div></footer>
 </body>
 </html>

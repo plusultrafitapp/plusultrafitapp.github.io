@@ -210,3 +210,16 @@ h2.sub:first-child { margin-top: 0; }
 h2.small-h { font-size: 20px; margin-top: 0; }
 .feature p.small { font-size: 14px; }
 .gallery:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+/* SEO/GEO pass 2026-12-16 */
+body.article .answer { font-size: 17px; background: var(--card); border: 1px solid var(--border);
+  border-left: 4px solid var(--accent); border-radius: 14px; padding: 16px 20px; margin: 0 0 18px; }
+body.article .updated { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+body.article .steps { padding-left: 22px; } body.article .steps li { margin: 8px 0; }
+.calc label { display: block; font-size: 15px; margin: 0 0 10px; }
+.calc output { display: block; font-size: 20px; font-weight: 700; margin: 14px 0 4px; }
+.calc { background: linear-gradient(135deg, color-mix(in srgb, var(--accent-2) 12%, var(--card)), var(--card)); }
+.calc fieldset { border: 0; padding: 0; margin: 4px 0 0; } .calc legend { font-size: 15px; margin-bottom: 6px; }
+.calc label.chk { display: inline-block; margin: 0 14px 8px 0; }
+.cta.soon { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+a.badge { display: inline-block; line-height: 0; } a.badge img { height: 50px; width: auto; }

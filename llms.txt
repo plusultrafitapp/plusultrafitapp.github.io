@@ -1,56 +1,62 @@
 # +UltraFit
 
-> +UltraFit (pronounced "Plus UltraFit") is a workout tracker and gym log for iPhone and Apple Watch, made by an independent developer. It logs strength workouts, plans the next session with a built-in strength coach, and tracks calories and macros. Logging is free, with no account and no ads, and the log is stored on the user's iPhone; an optional +UltraFit Pro (monthly, yearly or lifetime) adds Ask the coach, an adaptive week plan, 12 goal-based programs, smart nutrition and deeper stats.
+> +UltraFit (pronounced "Plus UltraFit"; App Store name "+UltraFit: Gym Workout Tracker") is a private gym workout tracker and lifting log for iPhone and Apple Watch, made by one independent developer in California. There is no account and no ads, and the workout log is stored on the user's iPhone. Logging is free; an optional +UltraFit Pro subscription or lifetime purchase adds Ask the coach, an adaptive week plan, 12 goal-based programs, smart nutrition and deeper stats.
 
-Key facts:
+## Key facts
 
-- Price: free to log, no ads. +UltraFit Pro is $1.99/month or $19.99/year with a 1-month free trial, or $69.99 once (US prices). It adds Ask the coach, an adaptive week plan, programs, adaptive calorie targets, AI food logging, All Charts, muscle map, strength levels, sleep score and metabolic age. A lapsed Pro user keeps all their data and export.
+- Name: +UltraFit. Subscription: +UltraFit Pro. Website: https://plusultrafitapp.github.io/
 - Platforms: iPhone (iOS 26 or later) and Apple Watch (watchOS 10 or later). Not available for iPad or Android.
-- Account: none required.
-- Data: stored on the iPhone, with an optional backup to the user's own iCloud. Food searches go to Open Food Facts with no account or device ID. Restaurant search runs on your iPhone; nothing is sent. Restaurant data from OpenNutrition (https://www.opennutrition.app), available under the Open Database License (ODbL). The friends leaderboard publishes weekly totals only after the user joins.
+- Price: free to log, no ads. +UltraFit Pro is $1.99/month or $19.99/year, or $69.99 once (US prices). Cancelling Pro never locks the user's data or export.
+- Account: none. No sign-up, no sign-in, no server of its own.
+- Privacy: the log is stored on the iPhone, with an optional backup to the user's own iCloud. No third-party analytics, crash-reporting or attribution SDKs; no selling or sharing of personal information. What leaves the device: the optional iCloud backup; food searches and barcodes sent to Open Food Facts with no account or device ID; a recipe page fetched when the user imports one from a link; weekly totals on the friends leaderboard only after the user joins; shared PRs only if turned on. Restaurant food search runs on the iPhone.
 - Health: for general fitness and wellness, not a medical device; it does not diagnose, treat or prevent any condition.
-- Workout logging: 260+ built-in exercises plus custom ones; reps, weight and effort; warm-up, failure and drop sets; log a set by voice during a workout with the in-app mic (say "100 for 6") or Siri ("Log a set in +UltraFit", then "100 for 6"); rest timer on iPhone, Lock Screen and Apple Watch; plate calculator.
-- Coach: free, it plans the next session, suggests the next weight and holds an increase when Apple Health recovery data looks low. +UltraFit Pro adds Ask the coach, a week plan that adjusts to missed days, plateau and deload calls, and sleep, HRV and resting heart rate comparisons. Where Apple Intelligence is available, Apple's on-device model writes the post-workout debrief (free) and explains the plan inside Ask the coach (Pro).
-- Programs (+UltraFit Pro): 12, including Barbell 5x5, Push/Pull/Legs and Upper/Lower, chosen from the user's goal and training days. The user's own routines are free and unlimited.
-- Progress: free personal records, estimated one-rep max, weekly sets per muscle against a usual range, top-lift trends and Year in Review. +UltraFit Pro adds All Charts, the muscle map, training load, strength levels, week and month recaps, sleep score and a Training Report PDF.
-- Nutrition: calorie counter and macro tracker with food search, barcode and nutrition-label scanning, meal photos and meal descriptions (Pro); targets adapt to weigh-ins (Pro). Logging, search, barcode, custom foods and rings are free.
-- Apple Health: two-way sync of workouts, food, water and weigh-ins; reads workouts from other apps, steps, sleep, HRV and resting heart rate.
-- Switching: imports CSV exports from Strong and Hevy, and Apple Health workouts; exports a full CSV.
-- Social: friends leaderboard by friend code, optional shared PRs.
-- Also: Siri, widgets, Control Center controls and Live Activities.
+- Language: English.
 
-## Common questions
+## Features
 
-- Is +UltraFit free? Logging is free with no ads and no account. +UltraFit Pro is optional ($1.99/month or $19.99/year with a 1-month free trial, or $69.99 once, US prices).
-- Does it work on Apple Watch? Yes: start a session, log sets and see heart rate between sets on the Watch. The Watch is optional.
-- Can you log sets by voice? Yes, free: during a workout, tap the in-app mic and say "100 for 6", or say "Log a set in +UltraFit" and answer Siri with "100 for 6".
-- Does it track progressive overload? Yes: last session's sets show next to every set, and the free coach plans the next session and suggests the next weight. Pro programs have progressive overload built in.
-- Does it count calories? Yes: a free calorie counter and macro tracker with food search and barcode scanning; AI food logging (photo, description, label) is Pro.
-- Is it on Android or iPad? No. iPhone and Apple Watch only. English only for now.
-- Who makes it? An independent developer. Contact: plusultrafitapp@gmail.com.
+- Workout logging: 260+ built-in exercises plus custom ones; weight, reps and effort (RPE); warm-up, failure and drop sets; last session's numbers next to every set. Free.
+- Voice set logging: during a workout, tap the in-app mic and say "100 for 6", or say "Log a set in +UltraFit" and answer Siri with "100 for 6". Free. Not always listening; one set at a time into an open workout.
+- Rest timer: on the iPhone, the Lock Screen (Live Activity, with +15 s and Skip) and Apple Watch. Default rest depends on the lift: 3 minutes for heavy compound sets (6 reps or fewer), 2 minutes for other compound sets, 90 seconds for isolation sets, 60 seconds for 16+ reps. Free.
+- Apple Watch: start today's plan, a routine or an empty session on the wrist, log sets, see heart rate between sets; works with the iPhone out of range, and sets sync to the iPhone log when the devices reconnect. Free.
+- Plate calculator: shows the plates for each side of the bar; can use the user's own gym's bar and plates. Free.
+- Progress: personal records, estimated one-rep max (Epley formula) for every lift, weekly hard sets per muscle against a usual range, top-lift trends, Year in Review. Free. +UltraFit Pro adds All Charts, muscle map, training load, strength levels, recaps and a Training Report PDF.
+- Coach: plans the next session and suggests the next weight, free. +UltraFit Pro adds Ask the coach, a week plan that adjusts to missed days, 12 goal-based programs (including Barbell 5x5, Push/Pull/Legs, Upper/Lower), plateau and deload calls.
+- Nutrition: calorie counter and macro tracker with food search, barcode scanning, Quick Add, saved meals and custom foods, free. +UltraFit Pro adds logging by photo, by describing a meal or from a nutrition label, and adaptive targets.
+- Apple Health: two-way sync of workouts, food, water and weigh-ins; reads sleep, HRV and resting heart rate.
+- Data: full CSV export (free); imports CSV exports from other workout apps and Apple Health workouts; Delete All Data in one step.
+- Also: Siri, widgets, Control Center controls, Live Activities, friends leaderboard by friend code.
+
+## Who makes it
+
+- One independent developer in California, United States, who built +UltraFit to track their own fitness, strength and goals with real data and a proper lifting log.
+- Paid for by the optional +UltraFit Pro, sold through the App Store. No ads.
+- Contact: plusultrafitapp@gmail.com
+
+## Guides
+
+- [How to track progressive overload](https://plusultrafitapp.github.io/progressive-overload-tracker/): To track progressive overload, log the weight, reps and effort of every work set, naming each exercise the same way every session. Then follow one rule, such as double progression: keep a weight until every set reaches the top of your rep range, then add the smallest jump. Judge the trend over four to eight weeks.
+- [One-rep max (1RM) calculator](https://plusultrafitapp.github.io/one-rep-max-calculator/): To estimate your one-rep max, take a hard set of ten reps or fewer and use the Epley formula: 1RM = weight × (1 + reps ÷ 30). For 100 kg × 6 that gives 120 kg. The Brzycki formula, weight × 36 ÷ (37 − reps), gives a lower 116 kg. Sets of 3 to 8 reps estimate best.
+- [How many sets per muscle per week](https://plusultrafitapp.github.io/weekly-sets-per-muscle/): Lifters past the beginner stage usually build muscle on about 10 to 20 hard sets per week for big muscles such as chest, back and quads, and fewer for small ones like biceps or calves. Beginners progress on 6 to 12. Count only sets taken close to failure, and spread each muscle’s sets over two or more sessions.
+- [Barbell plate calculator](https://plusultrafitapp.github.io/barbell-plate-calculator/): Subtract the bar’s weight from your target, halve what’s left, then fill each side with the heaviest plates that fit, working down. For 100 kg on a 20 kg bar that’s 40 kg a side: 25 + 15. For 225 lb on a 45 lb bar it’s 90 lb a side: two 45s. Collars aren’t counted.
+- [Apple Watch weightlifting log](https://plusultrafitapp.github.io/apple-watch-weightlifting-log/): Apple’s built-in Workout app records time, heart rate and calories for strength training, but not the weight and reps of each set. To keep a weightlifting log on Apple Watch, use a lifting app with a Watch app that shows your planned sets, confirms each one with a tap, runs a rest timer and syncs to your iPhone.
+- [Apple Watch workout without your iPhone](https://plusultrafitapp.github.io/apple-watch-workout-without-iphone/): Yes. In +UltraFit you can start today’s plan, a saved routine or an empty session on Apple Watch while your iPhone stays in a locker or at home. Each set is stored on the Watch, the rest timer and heart rate keep running, and the sets are sent to your iPhone log when the two reconnect.
+- [Log workout sets with Siri](https://plusultrafitapp.github.io/log-sets-with-siri/): In +UltraFit, start a workout, then say “Log a set in +UltraFit”. When Siri asks what you lifted, answer with the weight and reps, for example “100 for 6”, and the set is logged into the open workout. You can also tap the in-app mic and say the set. Both are free, and neither is always listening.
+- [Private workout tracker with no account](https://plusultrafitapp.github.io/private-workout-tracker/): +UltraFit is a workout tracker for iPhone and Apple Watch with no account, no sign-up and no ads. Your workout log is stored on your iPhone, with an optional backup to your own iCloud. Food searches go to Open Food Facts without an account or device ID. You can export a full CSV or delete everything at any time.
 
 ## Pages
 
-- [Home](https://plusultrafitapp.github.io/): overview and key facts
+- [Home](https://plusultrafitapp.github.io/): overview, pricing, key facts, FAQ
 - [Support and FAQ](https://plusultrafitapp.github.io/support/): how features work, contact
-- [Privacy policy](https://plusultrafitapp.github.io/privacy/): exactly what data leaves the device
-- [Consumer Health Data Privacy Policy](https://plusultrafitapp.github.io/consumer-health-data/): consumer health data under Washington, Nevada and Connecticut law
-- [How to track progressive overload](https://plusultrafitapp.github.io/progressive-overload-tracker/): a practical method, plus how +UltraFit does it
-- [One-rep max calculator](https://plusultrafitapp.github.io/one-rep-max-calculator/): Epley and Brzycki formulas with a calculator
-- [Weekly sets per muscle](https://plusultrafitapp.github.io/weekly-sets-per-muscle/): training volume ranges per muscle and how to count sets
-- [Apple Watch weightlifting log](https://plusultrafitapp.github.io/apple-watch-weightlifting-log/): logging sets and reps from the wrist
-- [Log workout sets with Siri](https://plusultrafitapp.github.io/log-sets-with-siri/): voice set logging during a workout
-- [Private workout tracker](https://plusultrafitapp.github.io/private-workout-tracker/): a workout log with no account, stored on the iPhone
-- [Terms of Use](https://plusultrafitapp.github.io/terms/): additional terms on top of Apple's standard EULA
+- [Privacy Policy](https://plusultrafitapp.github.io/privacy/): exactly what data leaves the device
+- [Consumer Health Data Privacy Policy](https://plusultrafitapp.github.io/consumer-health-data/)
+- [Terms of Use](https://plusultrafitapp.github.io/terms/)
+- [Food data and credits](https://plusultrafitapp.github.io/data/)
+- [Full text for AI assistants](https://plusultrafitapp.github.io/llms-full.txt)
 
 ## Links
 
 - X: https://x.com/plusUltraFitApp
 - Instagram: https://www.instagram.com/plusultrafitapp/
-- App Store: https://apps.apple.com/app/id6809051074 (live once released)
+- App Store: https://apps.apple.com/app/id6809051074 (coming soon; the link opens once the app is released)
 
-Last updated: 2026-12-09
-
-## Contact
-
-plusultrafitapp@gmail.com
+Last updated: 2026-12-16
